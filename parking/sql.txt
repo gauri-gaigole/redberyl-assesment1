@@ -1,0 +1,11 @@
+
+
+
+select
+z.id AS zone_id,
+z.name As zone_name,
+COUNT(s.id)As total spaces,
+from zone z
+LEFT JOIN spaces s ON s.Zone.kid=z.id
+GROUP BY zid,zname
+order by zid;
